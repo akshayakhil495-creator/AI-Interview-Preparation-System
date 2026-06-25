@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+    <title>Interview Questions</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+
+```
+<h1>Generated Interview Questions</h1>
+
+<ol>
+    {% for question in questions %}
+        <li>{{ question }}</li>
+    {% endfor %}
+</ol>
+
+<a href="/">Upload Another Resume</a>
+```
+
+</div>
+
+</body>
+</html>
